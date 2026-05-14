@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alani Gabriel | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">A.G.O</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1>ALANI GABRIEL<br>OLUWADAMILARE</h1>
+                <div class="typed-wrapper">
+                    <span class="static-text">I'm a </span>
+                    <span class="typed-text" id="typed-text"></span>
+                    <span class="cursor" id="cursor">|</span>
+                </div>
+                <p>Passionate about building elegant solutions to complex problems. 
+                   I turn ideas into reality through clean, efficient code.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-frame">
+                    <img src="images/profile.jpg" alt="Alani Gabriel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm Alani Gabriel Oluwadamillare, I'm a Student of Computer Science, Osun State University based in lagos, Nigeria — but more than that, I'm someone who genuinely loves technology AND people. 
+                        I discovered early that my greatest joy comes from helping someone understand something they thought was too difficult for them.</p>
+                    <p>I believe the tech gap in Africa is not a talent gap — it's an access and mentorship gap. 
+                        That's the gap I'm building my life around closing. Every project I build, every concept I teach, every line of code I write is part of that mission.
+I'm a Christian believer, and my faith shapes how I work — with integrity, with purpose, and with the understanding that real impact outlasts any single project.</p>
+                    <div class="personal-info">
+                        <div><strong>Name:</strong> Alani Gabriel Oluwadamillare</div>
+                        <div><strong>Location:</strong> Lagos, Nigeria</div>
+                        <div><strong>Email:</strong> alanigabrieldamilare3368@gmail.com</div>
+                        <div><strong>Freelance:</strong> Available</div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-dev"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Project Alpha</h3>
+                    <p>A full-stack web application built with modern technologies. Features user authentication, real-time updates, and responsive design.</p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> Code</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Project Beta</h3>
+                    <p>Mobile-first e-commerce platform with payment integration, shopping cart, and admin dashboard for inventory management.</p>
+                    <div class="project-tech">
+                        <span>Vue.js</span>
+                        <span>Express</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> Code</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Project Gamma</h3>
+                    <p>Data visualization dashboard that transforms complex datasets into actionable insights with interactive charts and filters.</p>
+                    <div class="project-tech">
+                        <span>D3.js</span>
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> Code</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill">HTML5/CSS3</div>
+                        <div class="skill">JavaScript (ES6+)</div>
+                        <div class="skill">React.js</div>
+                        <div class="skill">Vue.js</div>
+                        <div class="skill">Tailwind CSS</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill">Node.js</div>
+                        <div class="skill">Python</div>
+                        <div class="skill">Express.js</div>
+                        <div class="skill">Django</div>
+                        <div class="skill">RESTful APIs</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill">MongoDB</div>
+                        <div class="skill">PostgreSQL</div>
+                        <div class="skill">Git/GitHub</div>
+                        <div class="skill">Docker</div>
+                        <div class="skill">AWS</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm always excited to collaborate on interesting projects or discuss tech opportunities.</p>
+                    <div class="contact-details">
+                        <div><i class="fas fa-envelope"></i> alanigabrieldamilare3368@gmail.com</div>
+                        <div><i class="fas fa-phone"></i> +234 9135 164 430</div>
+                        <div><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Alani Gabriel Oluwadamillare. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
